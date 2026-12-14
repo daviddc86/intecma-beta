@@ -76,8 +76,13 @@
    <a class="btn v" href="https://www.facebook.com/profile.php?id=61592663440161" target="_blank" rel="noopener">Abrir en Facebook</a>
   </div>
   <div class="marco" id="fb">
-   <iframe title="Publicaciones de Intecma en Facebook" loading="lazy" allow="encrypted-media"
-    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61592663440161&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"></iframe>
+   <div class="bloqueo">
+    <p>Para ver las publicaciones de Facebook hay que aceptar las cookies.</p>
+    <div><button type="button" class="btn s" data-config-cookies>Configurar cookies</button>
+    <a class="btn s v" href="https://www.facebook.com/profile.php?id=61592663440161" target="_blank" rel="noopener">Abrir en Facebook</a></div>
+   </div>
+   <iframe hidden title="Publicaciones de Intecma en Facebook" loading="lazy" allow="encrypted-media"
+    data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61592663440161&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"></iframe>
   </div>
  </div></section>
 
@@ -105,14 +110,64 @@
     </dd>
    </dl>
    <div class="marco" id="mapa">
-    <iframe title="Ubicación de Intecma en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-     src="https://maps.google.com/maps?q=39.182359,-3.008504&ll=39.182359,-3.008425&hl=es&z=16&output=embed"></iframe>
+    <div class="bloqueo">
+     <p>Para ver el mapa hay que aceptar las cookies.</p>
+     <div><button type="button" class="btn s" data-config-cookies>Configurar cookies</button>
+     <a class="btn s v" href="https://www.google.com/maps/search/?api=1&amp;query=39.182359,-3.008425" target="_blank" rel="noopener">Abrir en Google Maps</a></div>
+    </div>
+    <iframe hidden title="Ubicación de Intecma en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+     data-src="https://maps.google.com/maps?q=39.182359,-3.008504&ll=39.182359,-3.008425&hl=es&z=16&output=embed"></iframe>
    </div>
   </div>
  </div></section>
 </main>
 
-<footer class="pie"><div class="w">© <span id="y"></span> Intecma, S.L. · <a href="https://www.facebook.com/profile.php?id=61592663440161" target="_blank" rel="noopener">Facebook</a></div></footer>
+<footer class="pie"><div class="w">
+ <p class="pie-linea">© <span id="y"></span> Diseño y Desarrollo Intecma, S.L. ·
+  <button type="button" class="enlace" id="abrir-politica">Política de cookies</button> ·
+  <button type="button" class="enlace" id="config-cookies">Configurar cookies</button></p>
+ <p class="legal">Diseño y Desarrollo Intecma, Sociedad Limitada · CIF B24934978 · Calle Alcoholeros, 17, 13700 Tomelloso (Ciudad Real) ·
+  <a href="mailto:admonintecma@hotmail.com">admonintecma@hotmail.com</a></p>
+ <!-- PENDIENTE (si procede): añadir aquí los datos de inscripción en el Registro Mercantil (provincia, tomo, folio, hoja). -->
+</div></footer>
+
+<!-- Imagen ampliada del carrusel -->
+<dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+ <button type="button" class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar imagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <figure>
+  <img id="visor-img" alt="">
+  <figcaption><strong id="visor-titulo"></strong><span id="visor-desc"></span></figcaption>
+ </figure>
+</dialog>
+
+<!-- Política de cookies -->
+<dialog class="ficha" id="politica" aria-labelledby="politica-titulo">
+ <div class="ficha-cuerpo">
+  <button type="button" class="visor-cerrar oscuro" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2 id="politica-titulo">Política de cookies</h2>
+  <p>Las cookies son pequeños archivos que una web o sus proveedores guardan en tu dispositivo. Con «Aceptar» o «Rechazar» decides sobre todas a la vez. Esta web las usa así:</p>
+  <ul>
+   <li><strong>Tu elección sobre cookies (técnica).</strong> Guardamos en el almacenamiento local de tu navegador si aceptas o rechazas las cookies de terceros, para no volver a preguntártelo. No te identifica ni se usa para rastrearte.</li>
+   <li><strong>Google Maps (Google).</strong> Muestra el mapa de nuestra ubicación. Solo se carga si aceptas; Google puede instalar cookies y tratar datos según <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">su política de cookies</a>.</li>
+   <li><strong>Plugin de Facebook (Meta).</strong> Muestra las publicaciones de nuestra página. Solo se carga si aceptas; Meta puede instalar cookies y tratar datos según <a href="https://www.facebook.com/privacy/policies/cookies/" target="_blank" rel="noopener">su política de cookies</a>.</li>
+  </ul>
+  <p>No usamos cookies propias de analítica ni de publicidad.</p>
+  <h3>Cambiar o retirar tu elección</h3>
+  <p>Puedes hacerlo cuando quieras con «Configurar cookies», al final de la página. Si ya aceptaste, las cookies que los terceros hayan guardado se eliminan desde los ajustes de tu navegador.</p>
+  <h3>Responsable</h3>
+  <p>Diseño y Desarrollo Intecma, Sociedad Limitada · CIF B24934978 · Calle Alcoholeros, 17, 13700 Tomelloso (Ciudad Real) · <a href="mailto:admonintecma@hotmail.com">admonintecma@hotmail.com</a></p>
+ </div>
+</dialog>
+
+<!-- Aviso de cookies -->
+<aside class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" tabindex="-1" hidden>
+ <p>Usamos cookies propias y de terceros (Google Maps y Facebook) para recordar tu elección y mostrar el mapa y las publicaciones. Puedes aceptarlas o rechazarlas todas.
+  <button type="button" class="enlace" id="cookies-info">Más información</button></p>
+ <div class="cookies-botones">
+  <button type="button" class="btn s" id="cookies-si">Aceptar</button>
+  <button type="button" class="btn s" id="cookies-no">Rechazar</button>
+ </div>
+</aside>
 
 <script src="js/trabajos.js"></script>
 <script src="js/main.js"></script>
